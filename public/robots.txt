@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-# Editable: replace with your final deployed domain
+# Editable: replace domain with your deployed Vercel / custom domain URL
 Sitemap: https://vedantaher.vercel.app/sitemap.xml

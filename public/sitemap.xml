@@ -1,10 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Editable: replace domain with your final deployed URL -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Editable: replace domain with your final deployed Vercel / custom domain URL -->
   <url>
     <loc>https://vedantaher.vercel.app/</loc>
     <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/vedant-aher-profile.webp</image:loc>
+      <image:title>Vedant Ramdas Aher – Professional Portrait</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/hiremind-ai/hiremind-ai-homepage.png</image:loc>
+      <image:title>HireMind AI – Intelligent Recruitment Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/sanjivani-admission-rag/educational-rag-learning-assistant.png</image:loc>
+      <image:title>Educational RAG Learning Assistant</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/recoverai/recoverai-dashboard.png</image:loc>
+      <image:title>RecoverAI – AI Recovery Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/tripwise/tripwise-homepage.png</image:loc>
+      <image:title>TripWise – Travel &amp; Hospitality Booking Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/avr-green/avr-green-login.png</image:loc>
+      <image:title>AVR GREEN Nursery Management System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/projects/flower-business-website/kamlesh-flowers-homepage.png</image:loc>
+      <image:title>Kamlesh Ful Bhandar – Flower Business Website</image:title>
+    </image:image>
   </url>
 </urlset>
