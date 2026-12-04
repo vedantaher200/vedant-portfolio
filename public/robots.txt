@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Editable: replace with your final deployed domain
+Sitemap: https://vedantaher.vercel.app/sitemap.xml

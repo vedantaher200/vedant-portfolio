@@ -1,0 +1,79 @@
+:root {
+  /* Fonts */
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Core Brand Blues */
+  --primary-blue: #2563EB;
+  --electric-blue: #60A5FA;
+  --accent-cyan: #38BDF8;
+  --emerald-accent: #10B981;
+  --amber-accent: #F59E0B;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-full: 9999px;
+
+  /* Spacing & Layout */
+  --nav-height: 72px;
+  --container-max: 1240px;
+  --section-pad-y: clamp(3.75rem, 6vw, 6.25rem);
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-smooth);
+  --transition-base: 280ms var(--ease-smooth);
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-primary: #080D19;
+  --bg-secondary: #111C30;
+  --bg-elevated: rgba(17, 28, 48, 0.82);
+  --bg-elevated-solid: #152238;
+  --bg-glass: rgba(17, 28, 48, 0.76);
+  --bg-glass-hover: rgba(21, 34, 56, 0.92);
+  --bg-nav: rgba(8, 13, 25, 0.88);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-blue: rgba(96, 165, 250, 0.24);
+  --border-strong: rgba(56, 189, 248, 0.42);
+
+  --shadow-card: 0 14px 36px -18px rgba(2, 6, 23, 0.72);
+  --shadow-glow: 0 0 28px -12px rgba(37, 99, 235, 0.28);
+  --grid-line: rgba(96, 165, 250, 0.055);
+  --input-bg: rgba(8, 13, 25, 0.68);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-primary: #F4F7FC;
+  --bg-secondary: #FFFFFF;
+  --bg-elevated: rgba(255, 255, 255, 0.9);
+  --bg-elevated-solid: #FFFFFF;
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --bg-glass-hover: #FFFFFF;
+  --bg-nav: rgba(244, 247, 252, 0.88);
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-blue: rgba(37, 99, 235, 0.25);
+  --border-strong: rgba(37, 99, 235, 0.45);
+
+  --shadow-card: 0 18px 40px -22px rgba(15, 23, 42, 0.16);
+  --shadow-glow: 0 12px 32px -12px rgba(37, 99, 235, 0.22);
+  --grid-line: rgba(37, 99, 235, 0.05);
+  --input-bg: #F8FAFC;
+}
