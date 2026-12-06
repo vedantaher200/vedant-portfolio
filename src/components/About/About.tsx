@@ -25,6 +25,23 @@ const ABOUT_PILLARS = [
   },
 ];
 
+const ABOUT_PORTRAITS = [
+  {
+    src: '/images/vedant-aher-professional-portrait-01.jpeg',
+    alt: 'Vedant Ramdas Aher – Full-Length Formal Outdoor Portrait',
+    caption: 'Vedant Ramdas Aher — Formal outdoor campus portrait',
+    width: 1512,
+    height: 2016,
+  },
+  {
+    src: '/images/vedant-aher-professional-portrait-02.jpeg',
+    alt: 'Vedant Ramdas Aher – Sanjivani University Blazer Portrait',
+    caption: 'Vedant Ramdas Aher — B.Tech CSE, Sanjivani University',
+    width: 3024,
+    height: 4032,
+  },
+];
+
 export function About() {
   return (
     <section id="about" className="section section-alt">
@@ -90,6 +107,25 @@ export function About() {
               );
             })}
           </div>
+        </div>
+
+        <div className="about-portraits-row" aria-label="Additional Portraits of Vedant Ramdas Aher">
+          {ABOUT_PORTRAITS.map((photo) => (
+            <figure key={photo.src} className="glass-card glass-card-interactive about-portrait-card">
+              <div className="about-portrait-media">
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="about-portrait-img"
+                />
+              </div>
+              <figcaption className="about-portrait-caption">{photo.caption}</figcaption>
+            </figure>
+          ))}
         </div>
       </div>
     </section>

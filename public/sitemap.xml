@@ -3,13 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vedantaher.vercel.app/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://vedantaher.vercel.app/images/vedant-aher-profile.webp</image:loc>
       <image:title>Vedant Ramdas Aher – Professional Portrait</image:title>
       <image:caption>Official professional portrait photograph of Vedant Ramdas Aher (Vedant Aher)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/vedant-aher-professional-portrait-01.jpeg</image:loc>
+      <image:title>Vedant Ramdas Aher – Full-Length Formal Outdoor Portrait</image:title>
+      <image:caption>Vedant Ramdas Aher (Vedant Aher) in formal dark suit outdoors on campus</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://vedantaher.vercel.app/images/vedant-aher-professional-portrait-02.jpeg</image:loc>
+      <image:title>Vedant Ramdas Aher – Sanjivani University Blazer Portrait</image:title>
+      <image:caption>Vedant Ramdas Aher (Vedant Aher), B.Tech Computer Science student in Sanjivani University blazer</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://vedantaher.vercel.app/images/projects/hiremind-ai/hiremind-ai-homepage.png</image:loc>
