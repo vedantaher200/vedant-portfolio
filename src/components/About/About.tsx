@@ -1,5 +1,6 @@
-import { Briefcase, Cpu, GraduationCap, Rocket } from 'lucide-react';
-import { PROFILE } from '../../data/profile';
+import { Briefcase, Cpu, ExternalLink, GraduationCap, Rocket } from 'lucide-react';
+import { PROFILE, SOCIAL_PROFILES } from '../../data/profile';
+import { SocialBrandIcon } from '../Icons/BrandIcons';
 
 const ABOUT_PILLARS = [
   {
@@ -10,7 +11,7 @@ const ABOUT_PILLARS = [
   {
     icon: Briefcase,
     title: 'Career',
-    text: 'Selected as AI Engineer at Shortfundly (₹4.5 LPA, Chennai — Offer Received) with prior 2-month internship at ByteSwap Solutions, Pune.',
+    text: 'Incoming AI Engineer at Shortfundly, Chennai (₹4.5 LPA — Offer Received, pre-joining) with a prior 2-month internship at ByteSwap Solutions, Pune.',
   },
   {
     icon: Cpu,
@@ -20,7 +21,7 @@ const ABOUT_PILLARS = [
   {
     icon: Rocket,
     title: 'Entrepreneurship',
-    text: 'Founder & CFO at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com), guiding financial planning, operations, and business strategy.',
+    text: 'Founder & Chief Financial Officer (CFO) at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com), guiding financial planning, operations, and business strategy.',
   },
 ];
 
@@ -47,6 +48,32 @@ export function About() {
             {PROFILE.aboutSummary.map((paragraph, idx) => (
               <p key={idx}>{paragraph}</p>
             ))}
+
+            <div className="about-verified-profiles">
+              <span className="about-links-eyebrow mono">Verified Profiles &amp; Contact</span>
+              <div className="about-profile-links">
+                {SOCIAL_PROFILES.map((item) => (
+                  <a
+                    key={item.id}
+                    href={item.url}
+                    target={item.isExternal ? '_blank' : undefined}
+                    rel={item.isExternal ? 'noopener noreferrer' : undefined}
+                    aria-label={item.ariaLabel}
+                    className="about-profile-pill"
+                  >
+                    <SocialBrandIcon
+                      platform={item.id}
+                      size={15}
+                      style={{ color: 'var(--electric-blue)', flexShrink: 0 }}
+                    />
+                    <span>{item.id === 'email' ? item.displayValue : item.label}</span>
+                    {item.isExternal && (
+                      <ExternalLink size={12} style={{ color: 'var(--text-muted)', flexShrink: 0 }} aria-hidden="true" />
+                    )}
+                  </a>
+                ))}
+              </div>
+            </div>
           </article>
 
           <div className="about-cards-grid">

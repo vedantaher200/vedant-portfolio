@@ -60,8 +60,8 @@ export function Hero({ pdfAvailable, onOpenCommandPalette }: HeroProps) {
           <div className="hero-highlights">
             <article className="hero-highlight-card">
               <div className="hero-highlight-top">
-                <span className="hero-highlight-title">AI Engineer – Shortfundly</span>
-                <span className="badge badge-cyan">Selected / Offer Received</span>
+                <span className="hero-highlight-title">Incoming AI Engineer – Shortfundly</span>
+                <span className="badge badge-cyan">Offer Received</span>
               </div>
               <div className="hero-highlight-meta">
                 <span>₹4.5 LPA</span>
@@ -73,13 +73,20 @@ export function Hero({ pdfAvailable, onOpenCommandPalette }: HeroProps) {
 
             <article className="hero-highlight-card">
               <div className="hero-highlight-top">
-                <span className="hero-highlight-title">Chief Financial Officer – AVRMitra</span>
-                <span className="badge badge-emerald">Technology Startup</span>
+                <span className="hero-highlight-title">Founder &amp; CFO – AVRMitra</span>
+                <span className="badge badge-emerald">AVRMitra · AJETAS</span>
               </div>
               <div className="hero-highlight-meta">
-                <span className="career-meta-item">
-                  <Building2 size={14} aria-hidden="true" /> Startup Leadership
-                </span>
+                <a
+                  href={PROFILE.avrmitraCfoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="career-meta-item"
+                  style={{ color: 'var(--electric-blue)', textDecoration: 'underline' }}
+                >
+                  <Building2 size={14} aria-hidden="true" /> AVRMitra CFO Profile{' '}
+                  <ExternalLink size={12} aria-hidden="true" />
+                </a>
                 <a
                   href={PROFILE.avrmitraUrl}
                   target="_blank"
@@ -133,6 +140,8 @@ export function Hero({ pdfAvailable, onOpenCommandPalette }: HeroProps) {
                   src={PROFILE.profilePhotoUrl}
                   alt="Vedant Ramdas Aher – Professional Portrait"
                   className="profile-photo-img"
+                  fetchPriority="high"
+                  decoding="async"
                 />
               ) : (
                 <>

@@ -58,6 +58,15 @@ export function Leadership() {
                 <ExternalLink size={14} aria-hidden="true" />
               </a>
               <a
+                href={PROFILE.avrmitraCfoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-secondary btn-sm"
+              >
+                AVRMitra CFO Profile
+                <ExternalLink size={14} aria-hidden="true" />
+              </a>
+              <a
                 href={avrmitraOrg.website}
                 target="_blank"
                 rel="noopener noreferrer"

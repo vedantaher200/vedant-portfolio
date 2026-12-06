@@ -22,34 +22,35 @@ export const NAV_ITEMS: NavItem[] = [
 export const PROFILE: ProfileData = {
   fullName: 'Vedant Ramdas Aher',
   shortName: 'Vedant Aher',
-  headline: 'AI Engineer | Full-Stack Developer | Founder & CFO at AVRMitra',
-  heroGreeting: "Hello, I'm Vedant Aher.",
+  headline:
+    'Incoming AI Engineer at Shortfundly | B.Tech CSE Student | Founder & CFO at AVRMitra',
+  heroGreeting: "Hello, I'm Vedant Ramdas Aher.",
   heroBrandTitle: 'Engineering × AI × Startup Leadership',
-  heroSubtitle: 'AI Engineer · Full-Stack Developer · Founder & CFO at AVRMitra',
+  heroSubtitle: 'Vedant Aher · Incoming AI Engineer (Shortfundly) · Founder & CFO at AVRMitra',
   heroIntro:
-    "I'm a Computer Science Engineering student focused on Artificial Intelligence, Generative AI, Machine Learning, and Full-Stack Development — building practical software systems alongside serving as Founder & CFO at AVRMitra.",
+    'Vedant Ramdas Aher, professionally known as Vedant Aher, is a B.Tech Computer Science & Engineering student at Sanjivani University, Kopargaon, an incoming AI Engineer at Shortfundly, Chennai, and Founder & Chief Financial Officer (CFO) at AVRMitra.',
   aboutSummary: [
-    'I am pursuing a B.Tech in Computer Science & Engineering at Sanjivani University, Kopargaon (Expected Graduation: 2027), building engineering depth across Artificial Intelligence, Retrieval-Augmented Generation, backend APIs, and full-stack web architecture.',
-    'My practical experience includes a 2-month software internship at ByteSwap Solutions in Pune and designing applied software platforms spanning AI recruitment intelligence, university admission RAG assistants, travel booking workflows, and business operations systems.',
-    'I have been selected as an AI Engineer at Shortfundly (₹4.5 LPA, Chennai — Offer Received) and serve as Founder & CFO at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com).',
+    'Vedant Ramdas Aher is pursuing a B.Tech in Computer Science & Engineering at Sanjivani University, Kopargaon (Expected Graduation: 2027), focusing on Artificial Intelligence, Generative AI, Retrieval-Augmented Generation (RAG), backend APIs, and full-stack web architecture.',
+    'His practical background includes a 2-month software internship at ByteSwap Solutions in Pune and building applied software projects spanning HireMind AI, Educational RAG Learning Assistant, RecoverAI, TripWise, AVR Green Nursery Management System, and Kamlesh Ful Bhandar.',
+    'He is an incoming AI Engineer at Shortfundly, Chennai (₹4.5 LPA — Offer Received, pre-joining status) and serves as Founder & Chief Financial Officer (CFO) at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com).',
   ],
   location: 'Kopargaon / Pune, Maharashtra, India',
   githubUrl: 'https://github.com/vedantaher200',
   githubUsername: 'vedantaher200',
   linkedinUrl: 'https://www.linkedin.com/in/vedant-aher-5352b3223',
   instagramUrl: 'https://www.instagram.com/omiee._.96k/',
-  // Set verified public email below when ready to publish
-  email: null,
+  email: 'vedantdayal2003@gmail.com',
   avrmitraUrl: 'https://avrmitra.com/',
+  avrmitraCfoUrl: 'https://www.avrmitra.com/cfo',
   resumePdfPath: '/resume/Vedant_Ramdas_Aher_Resume.pdf',
   // Set path (e.g. '/images/vedant.jpg') once portrait is added in public/images/
   profilePhotoUrl: '/images/vedant-aher-profile.webp',
   highlights: [
     {
       id: 'shortfundly-highlight',
-      title: 'AI Engineer – Shortfundly',
+      title: 'Incoming AI Engineer – Shortfundly',
       organization: 'Shortfundly',
-      badge: 'Selected / Offer Received',
+      badge: 'Offer Received · Pre-Joining',
       meta: ['₹4.5 LPA', 'Chennai, India'],
     },
     {
@@ -57,7 +58,7 @@ export const PROFILE: ProfileData = {
       title: 'Founder & CFO at AVRMitra',
       organization: 'AVRMitra',
       badge: 'AJETAS.com Live',
-      meta: ['avrmitra.com', 'ajetas.com'],
+      meta: ['avrmitra.com/cfo', 'ajetas.com'],
     },
   ],
   avrmitraOrg: {
@@ -84,36 +85,64 @@ export const PROFILE: ProfileData = {
 };
 
 export interface SocialProfileLink {
-  id: 'github' | 'linkedin' | 'instagram';
+  id: 'linkedin' | 'github' | 'instagram' | 'avrmitra-cfo' | 'email';
   label: string;
+  displayValue: string;
   url: string;
   ariaLabel: string;
+  isExternal: boolean;
 }
 
 export const SOCIAL_PROFILES: SocialProfileLink[] = [
-  {
-    id: 'github',
-    label: 'GitHub',
-    url: PROFILE.githubUrl,
-    ariaLabel: 'GitHub profile (opens in a new tab)',
-  },
   ...(PROFILE.linkedinUrl
     ? [
         {
           id: 'linkedin' as const,
           label: 'LinkedIn',
+          displayValue: PROFILE.linkedinUrl,
           url: PROFILE.linkedinUrl,
-          ariaLabel: 'LinkedIn profile (opens in a new tab)',
+          ariaLabel: 'LinkedIn profile of Vedant Ramdas Aher (opens in a new tab)',
+          isExternal: true,
         },
       ]
     : []),
+  {
+    id: 'github',
+    label: 'GitHub',
+    displayValue: PROFILE.githubUrl,
+    url: PROFILE.githubUrl,
+    ariaLabel: 'GitHub profile of Vedant Ramdas Aher (opens in a new tab)',
+    isExternal: true,
+  },
   ...(PROFILE.instagramUrl
     ? [
         {
           id: 'instagram' as const,
           label: 'Instagram',
+          displayValue: PROFILE.instagramUrl,
           url: PROFILE.instagramUrl,
-          ariaLabel: 'Instagram profile (opens in a new tab)',
+          ariaLabel: 'Instagram profile of Vedant Ramdas Aher (opens in a new tab)',
+          isExternal: true,
+        },
+      ]
+    : []),
+  {
+    id: 'avrmitra-cfo',
+    label: 'AVRMitra CFO Profile',
+    displayValue: PROFILE.avrmitraCfoUrl,
+    url: PROFILE.avrmitraCfoUrl,
+    ariaLabel: 'AVRMitra CFO Profile of Vedant Ramdas Aher (opens in a new tab)',
+    isExternal: true,
+  },
+  ...(PROFILE.email
+    ? [
+        {
+          id: 'email' as const,
+          label: 'Email',
+          displayValue: PROFILE.email,
+          url: `mailto:${PROFILE.email}`,
+          ariaLabel: `Send email to ${PROFILE.email}`,
+          isExternal: false,
         },
       ]
     : []),

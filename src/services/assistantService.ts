@@ -121,7 +121,7 @@ function buildLocalReply(rawQuery: string): AssistantReply {
 
   if (q.includes('github') || q.includes('repo') || q.includes('contact') || q.includes('resume')) {
     return {
-      answer: `You can explore Vedant's GitHub at ${PROFILE.githubUrl}, visit AVRMitra at ${PROFILE.avrmitraUrl}, preview his CV summary in the Resume section, or send a message using the Contact form.`,
+      answer: `You can connect with Vedant via LinkedIn (${PROFILE.linkedinUrl}), GitHub (${PROFILE.githubUrl}), Instagram (${PROFILE.instagramUrl}), his AVRMitra CFO profile (${PROFILE.avrmitraCfoUrl}), or email at ${PROFILE.email}.`,
       sourceMode: 'local-verified',
       relatedSection: '#contact',
     };
@@ -129,7 +129,7 @@ function buildLocalReply(rawQuery: string): AssistantReply {
 
   if (q.includes('who') || q.includes('vedant') || q.includes('about') || q.includes('hello') || q.includes('hi')) {
     return {
-      answer: `${PROFILE.fullName} is a B.Tech Computer Science & Engineering student at Sanjivani University (Expected 2027), selected as an AI Engineer at Shortfundly (₹4.5 LPA, Offer Received), and Chief Financial Officer (CFO) at AVRMitra. He builds practical AI, RAG, and Full-Stack software products.`,
+      answer: `${PROFILE.fullName}, professionally known as ${PROFILE.shortName}, is a B.Tech Computer Science & Engineering student at Sanjivani University (Expected 2027), incoming AI Engineer at Shortfundly, Chennai (Offer Received), and Founder & CFO at AVRMitra.`,
       sourceMode: 'local-verified',
       relatedSection: '#about',
     };

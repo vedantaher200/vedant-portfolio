@@ -17,12 +17,12 @@ export const CERTIFICATIONS: CredentialItem[] = [
 export const ACHIEVEMENTS: CredentialItem[] = [
   {
     id: 'ach-shortfundly-offer',
-    title: 'AI Engineer Selection — Shortfundly (₹4.5 LPA)',
+    title: 'Incoming AI Engineer — Shortfundly (₹4.5 LPA)',
     issuer: 'Shortfundly · Chennai, Tamil Nadu',
     category: 'Academic Achievements',
     dateLabel: 'Offer Received',
     summary:
-      'Selected for the AI Engineer role at Shortfundly with a ₹4.5 LPA package (Selection / Offer Received status prior to joining).',
+      'Incoming AI Engineer at Shortfundly with a ₹4.5 LPA package (Selection / Offer Received status prior to joining).',
     documentUrl: null,
     verified: true,
   },

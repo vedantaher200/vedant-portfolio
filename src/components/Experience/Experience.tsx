@@ -120,14 +120,26 @@ export function Experience() {
                   ))}
                 </ul>
 
-                {(exp.productUrl || exp.websiteUrl) && (
+                {(exp.productUrl || exp.profileUrl || exp.websiteUrl) && (
                   <div className="experience-actions">
+                    {exp.profileUrl && (
+                      <a
+                        href={exp.profileUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-primary btn-sm"
+                        aria-label="AVRMitra CFO Profile (opens in a new tab)"
+                      >
+                        {exp.profileLabel ?? 'AVRMitra CFO Profile'}
+                        <ExternalLink size={14} aria-hidden="true" />
+                      </a>
+                    )}
                     {exp.productUrl && (
                       <a
                         href={exp.productUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="btn btn-primary btn-sm"
+                        className="btn btn-secondary btn-sm"
                       >
                         {exp.productLabel ?? 'Explore Product'}
                         <ExternalLink size={14} aria-hidden="true" />

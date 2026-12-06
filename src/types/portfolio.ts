@@ -48,6 +48,7 @@ export interface ProfileData {
   instagramUrl: string | null;
   email: string | null;
   avrmitraUrl: string;
+  avrmitraCfoUrl: string;
   resumePdfPath: string;
   profilePhotoUrl: string | null;
   highlights: CareerHighlight[];
@@ -97,6 +98,8 @@ export interface ExperienceItem {
   highlights: string[];
   websiteUrl?: string;
   websiteLabel?: string;
+  profileUrl?: string;
+  profileLabel?: string;
   productUrl?: string;
   productLabel?: string;
   productStatus?: string;

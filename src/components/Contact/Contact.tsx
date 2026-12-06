@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   ExternalLink,
   Loader2,
-  Mail,
   Send,
 } from 'lucide-react';
 import { SocialBrandIcon } from '../Icons/BrandIcons';
@@ -68,8 +67,10 @@ export function Contact() {
     {
       id: 'avrmitra',
       label: 'AVRMitra Website',
+      displayValue: PROFILE.avrmitraUrl,
       url: PROFILE.avrmitraUrl,
       ariaLabel: 'AVRMitra website (opens in a new tab)',
+      isExternal: true,
       icon: (
         <Building2
           size={20}
@@ -107,8 +108,8 @@ export function Contact() {
                 <a
                   key={item.id}
                   href={item.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={item.isExternal ? '_blank' : undefined}
+                  rel={item.isExternal ? 'noopener noreferrer' : undefined}
                   aria-label={item.ariaLabel}
                   className="contact-link-row"
                 >
@@ -116,29 +117,19 @@ export function Contact() {
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <strong style={{ display: 'block', fontSize: '0.94rem' }}>{item.label}</strong>
                     <span className="mono" style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-                      {item.url}
+                      {item.displayValue}
                     </span>
                   </div>
-                  <ExternalLink
-                    size={15}
-                    className="contact-link-arrow"
-                    style={{ flexShrink: 0, color: 'var(--text-muted)' }}
-                    aria-hidden="true"
-                  />
+                  {item.isExternal && (
+                    <ExternalLink
+                      size={15}
+                      className="contact-link-arrow"
+                      style={{ flexShrink: 0, color: 'var(--text-muted)' }}
+                      aria-hidden="true"
+                    />
+                  )}
                 </a>
               ))}
-
-              {PROFILE.email && (
-                <a href={`mailto:${PROFILE.email}`} className="contact-link-row">
-                  <Mail size={20} style={{ color: 'var(--electric-blue)', flexShrink: 0 }} aria-hidden="true" />
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <strong style={{ display: 'block', fontSize: '0.94rem' }}>Email</strong>
-                    <span className="mono" style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-                      {PROFILE.email}
-                    </span>
-                  </div>
-                </a>
-              )}
             </div>
           </aside>
 

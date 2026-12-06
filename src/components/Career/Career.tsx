@@ -22,9 +22,9 @@ export function Career() {
             <div className="career-card-head">
               <div>
                 <h3 className="career-org-title">Shortfundly</h3>
-                <p className="career-role-sub">AI Engineer</p>
+                <p className="career-role-sub">Incoming AI Engineer</p>
               </div>
-              <span className="badge badge-cyan">Selected / Offer Received</span>
+              <span className="badge badge-cyan">Offer Received · Pre-Joining</span>
             </div>
 
             <div className="career-meta-list">
@@ -37,7 +37,7 @@ export function Career() {
             </div>
 
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-              Selected for the AI Engineer opportunity at Shortfundly, aligning with my focus on
+              Incoming AI Engineer at Shortfundly in Chennai, aligning with my focus on
               Generative AI, Natural Language Processing, and applied machine learning product
               development.
             </p>
@@ -58,8 +58,8 @@ export function Career() {
           <article className="glass-card glass-card-interactive career-card">
             <div className="career-card-head">
               <div>
-                <h3 className="career-org-title">{avrmitraOrg.name}</h3>
-                <p className="career-role-sub">{avrmitraOrg.designation}</p>
+                <h3 className="career-org-title">Company: {avrmitraOrg.name}</h3>
+                <p className="career-role-sub">Role: Founder &amp; Chief Financial Officer (CFO)</p>
               </div>
               <span className="badge badge-emerald">{avrmitraOrg.type}</span>
             </div>
@@ -68,6 +68,16 @@ export function Career() {
               <span className="career-meta-item">
                 <Building2 size={16} aria-hidden="true" /> Executive Leadership
               </span>
+              <a
+                href={PROFILE.avrmitraCfoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="career-meta-item"
+                aria-label="AVRMitra CFO Profile (opens in a new tab)"
+                style={{ color: 'var(--electric-blue)' }}
+              >
+                <ExternalLink size={15} aria-hidden="true" /> AVRMitra CFO Profile ({PROFILE.avrmitraCfoUrl})
+              </a>
               <a
                 href={avrmitraOrg.website}
                 target="_blank"

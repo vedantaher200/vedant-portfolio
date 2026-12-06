@@ -4,18 +4,18 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: 'shortfundly',
     organization: 'Shortfundly',
-    role: 'AI Engineer',
+    role: 'Incoming AI Engineer',
     track: 'offer',
     statusBadge: 'Selected / Offer Received',
     location: 'Chennai, Tamil Nadu',
     durationOrPackage: '₹4.5 LPA',
     period: 'Selection / Offer Received',
     description:
-      'Selected for the AI Engineer role at Shortfundly. Status reflects an official selection and offer received prior to joining.',
+      'Incoming AI Engineer at Shortfundly in Chennai. Status reflects an official selection and offer received prior to joining.',
     highlights: [
-      'Role: AI Engineer (Offer Received — ₹4.5 LPA)',
+      'Role: Incoming AI Engineer (Offer Received — ₹4.5 LPA)',
       'Location: Chennai, Tamil Nadu',
-      'Status: Selected / Offer Received (pre-joining)',
+      'Status: Offer Received (pre-joining)',
     ],
   },
   {
@@ -46,10 +46,14 @@ export const EXPERIENCES: ExperienceItem[] = [
     description:
       'Founder & CFO at AVRMitra, serving in executive leadership behind the company and its successfully launched live product AJETAS (ajetas.com).',
     highlights: [
-      'Designation: Founder & CFO at AVRMitra',
+      'Company: AVRMitra',
+      'Role: Founder & Chief Financial Officer (CFO)',
+      'Profile: https://www.avrmitra.com/cfo',
       'Launched Product: AJETAS (ajetas.com) — Successfully Launched and Live, a product of AVRMitra',
       'Financial planning, budgeting, business operations, resource allocation, and strategic planning',
     ],
+    profileUrl: 'https://www.avrmitra.com/cfo',
+    profileLabel: 'AVRMitra CFO Profile',
     websiteUrl: 'https://avrmitra.com/',
     websiteLabel: 'AVRMitra Website',
     productUrl: 'https://www.ajetas.com/',
@@ -102,12 +106,12 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
   {
     id: 'journey-shortfundly',
     phase: 'Lead',
-    title: 'AI Engineer Selection — Shortfundly',
+    title: 'Incoming AI Engineer — Shortfundly',
     subtitle: 'Chennai, Tamil Nadu · ₹4.5 LPA',
-    dateLabel: 'Selected / Offer Received',
+    dateLabel: 'Offer Received · Pre-Joining',
     category: 'Career Offer',
     description:
-      'Selected for the AI Engineer role at Shortfundly with a ₹4.5 LPA compensation offer (Offer Received — pre-joining status).',
+      'Incoming AI Engineer at Shortfundly, Chennai with a ₹4.5 LPA compensation offer (Offer Received — pre-joining status).',
   },
   {
     id: 'journey-graduation',

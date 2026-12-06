@@ -64,7 +64,7 @@ export function Resume({
             <h3 style={{ fontSize: '1.42rem' }}>{PROFILE.fullName}</h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
               {EDUCATION.degree} in {EDUCATION.field} at {EDUCATION.institution} (Expected{' '}
-              {EDUCATION.expectedGraduation}), selected as AI Engineer at Shortfundly (₹4.5 LPA,
+              {EDUCATION.expectedGraduation}), incoming AI Engineer at Shortfundly (₹4.5 LPA,
               Chennai — Offer Received), ByteSwap Solutions 2-month intern (Pune), and Founder
               &amp; CFO at AVRMitra.
             </p>
@@ -99,8 +99,8 @@ export function Resume({
             <div className="resume-snap-row">
               <Briefcase size={16} style={{ color: 'var(--accent-cyan)', flexShrink: 0 }} aria-hidden="true" />
               <div>
-                <strong>Shortfundly — AI Engineer</strong>
-                <span>Selected / Offer Received · ₹4.5 LPA · Chennai</span>
+                <strong>Shortfundly — Incoming AI Engineer</strong>
+                <span>Offer Received · Pre-Joining · ₹4.5 LPA · Chennai</span>
               </div>
             </div>
             <div className="resume-snap-row">
