@@ -136,13 +136,19 @@ export function Hero({ pdfAvailable, onOpenCommandPalette }: HeroProps) {
           <div className="profile-frame">
             <div className={`profile-identity-card ${PROFILE.profilePhotoUrl ? 'has-photo' : ''}`}>
               {PROFILE.profilePhotoUrl ? (
-                <img
-                  src={PROFILE.profilePhotoUrl}
-                  alt="Vedant Ramdas Aher – Professional Portrait"
-                  className="profile-photo-img"
-                  fetchPriority="high"
-                  decoding="async"
-                />
+                <figure style={{ margin: 0, width: '100%', height: '100%' }}>
+                  <img
+                    src={PROFILE.profilePhotoUrl}
+                    alt="Vedant Ramdas Aher – Professional Portrait"
+                    title="Vedant Ramdas Aher – Professional Portrait"
+                    width={1024}
+                    height={1536}
+                    className="profile-photo-img"
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                  />
+                </figure>
               ) : (
                 <>
                   <div className="identity-visual-grid" aria-hidden="true" />
