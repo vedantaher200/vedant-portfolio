@@ -3,9 +3,7 @@ export type ThemeMode = 'dark' | 'light';
 export type NavSectionId =
   | 'home'
   | 'about'
-  | 'identity'
   | 'career'
-  | 'leadership'
   | 'education'
   | 'experience'
   | 'skills'
@@ -47,26 +45,9 @@ export interface ProfileData {
   linkedinUrl: string | null;
   instagramUrl: string | null;
   email: string | null;
-  avrmitraUrl: string;
-  avrmitraCfoUrl: string;
   resumePdfPath: string;
   profilePhotoUrl: string | null;
   highlights: CareerHighlight[];
-  avrmitraOrg: {
-    name: string;
-    website: string;
-    type: string;
-    ceo: string;
-    cfo: string;
-    designation: string;
-    responsibilities: string[];
-    launchedProduct: {
-      name: string;
-      website: string;
-      status: string;
-      relationship: string;
-    };
-  };
 }
 
 export interface CgpaMetric {
@@ -89,23 +70,16 @@ export interface ExperienceItem {
   id: string;
   organization: string;
   role: string;
-  track: 'offer' | 'internship' | 'leadership';
+  track: 'offer' | 'internship';
   statusBadge: string;
   location: string;
   durationOrPackage: string;
   period: string;
   description: string;
   highlights: string[];
-  websiteUrl?: string;
-  websiteLabel?: string;
-  profileUrl?: string;
-  profileLabel?: string;
-  productUrl?: string;
-  productLabel?: string;
-  productStatus?: string;
 }
 
-export type JourneyPhase = 'Learn' | 'Build' | 'Lead';
+export type JourneyPhase = 'Learn' | 'Build' | 'Career';
 
 export interface JourneyMilestone {
   id: string;
@@ -113,7 +87,7 @@ export interface JourneyMilestone {
   title: string;
   subtitle: string;
   dateLabel: string;
-  category: 'Education' | 'Internship' | 'Projects' | 'Leadership' | 'Career Offer';
+  category: 'Education' | 'Internship' | 'Projects' | 'Career Offer';
   description: string;
 }
 

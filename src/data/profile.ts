@@ -3,10 +3,8 @@ import type { NavItem, ProfileData } from '../types/portfolio';
 export const NAV_ITEMS: NavItem[] = [
   { id: 'home', label: 'Home', primary: true },
   { id: 'about', label: 'About', primary: true },
-  { id: 'identity', label: 'Engineering × Business', primary: false },
   { id: 'career', label: 'Career', primary: true },
-  { id: 'leadership', label: 'Leadership', primary: true },
-  { id: 'education', label: 'Education', primary: false },
+  { id: 'education', label: 'Education', primary: true },
   { id: 'experience', label: 'Experience', primary: true },
   { id: 'skills', label: 'Skills', primary: true },
   { id: 'projects', label: 'Projects', primary: true },
@@ -22,17 +20,16 @@ export const NAV_ITEMS: NavItem[] = [
 export const PROFILE: ProfileData = {
   fullName: 'Vedant Ramdas Aher',
   shortName: 'Vedant Aher',
-  headline:
-    'Incoming AI Engineer at Shortfundly | B.Tech CSE Student | Founder & CFO at AVRMitra',
+  headline: 'B.Tech Computer Science & Engineering Student | Incoming AI Engineer',
   heroGreeting: "Hello, I'm Vedant Ramdas Aher.",
-  heroBrandTitle: 'Engineering × AI × Startup Leadership',
-  heroSubtitle: 'Vedant Aher · Incoming AI Engineer (Shortfundly) · Founder & CFO at AVRMitra',
+  heroBrandTitle: 'B.Tech CSE · Sanjivani University · Incoming AI Engineer',
+  heroSubtitle: 'Vedant Aher · B.Tech Computer Science & Engineering Student · Incoming AI Engineer',
   heroIntro:
-    'Vedant Ramdas Aher, professionally known as Vedant Aher, is a B.Tech Computer Science & Engineering student at Sanjivani University, Kopargaon, an incoming AI Engineer at Shortfundly, Chennai, and Founder & Chief Financial Officer (CFO) at AVRMitra.',
+    'Vedant Ramdas Aher, known as Vedant Aher, is a B.Tech Computer Science & Engineering student at Sanjivani University, Kopargaon (Expected 2027), and an incoming AI Engineer at Shortfundly, Chennai — building practical AI and full-stack software projects.',
   aboutSummary: [
-    'Vedant Ramdas Aher is pursuing a B.Tech in Computer Science & Engineering at Sanjivani University, Kopargaon (Expected Graduation: 2027), focusing on Artificial Intelligence, Generative AI, Retrieval-Augmented Generation (RAG), backend APIs, and full-stack web architecture.',
-    'His practical background includes a 2-month software internship at ByteSwap Solutions in Pune and building applied software projects spanning HireMind AI, Educational RAG Learning Assistant, RecoverAI, TripWise, AVR Green Nursery Management System, and Kamlesh Ful Bhandar.',
-    'He is an incoming AI Engineer at Shortfundly, Chennai (₹4.5 LPA — Offer Received, pre-joining status) and serves as Founder & Chief Financial Officer (CFO) at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com).',
+    'Vedant Ramdas Aher is pursuing a B.Tech in Computer Science & Engineering at Sanjivani University, Kopargaon (Expected Graduation: 2027, CGPA: 7.00), focusing on core computer science, backend APIs, full-stack web architecture, and applied AI.',
+    'His practical background includes a 2-month software internship at ByteSwap Solutions in Pune and building software projects including HireMind AI, Educational RAG Learning Assistant, RecoverAI, TripWise, AVR Green Nursery Management System, and Kamlesh Ful Bhandar.',
+    'He has been selected as an Incoming AI Engineer at Shortfundly, Chennai (₹4.5 LPA — Offer Received, pre-joining status).',
   ],
   location: 'Kopargaon / Pune, Maharashtra, India',
   githubUrl: 'https://github.com/vedantaher200',
@@ -40,10 +37,7 @@ export const PROFILE: ProfileData = {
   linkedinUrl: 'https://www.linkedin.com/in/vedant-aher-5352b3223',
   instagramUrl: 'https://www.instagram.com/omiee._.96k/',
   email: 'vedantdayal2003@gmail.com',
-  avrmitraUrl: 'https://avrmitra.com/',
-  avrmitraCfoUrl: 'https://www.avrmitra.com/cfo',
   resumePdfPath: '/resume/Vedant_Ramdas_Aher_Resume.pdf',
-  // Set path (e.g. '/images/vedant.jpg') once portrait is added in public/images/
   profilePhotoUrl: '/images/vedant-aher-profile.webp',
   highlights: [
     {
@@ -54,38 +48,17 @@ export const PROFILE: ProfileData = {
       meta: ['₹4.5 LPA', 'Chennai, India'],
     },
     {
-      id: 'avrmitra-highlight',
-      title: 'Founder & CFO at AVRMitra',
-      organization: 'AVRMitra',
-      badge: 'AJETAS.com Live',
-      meta: ['avrmitra.com/cfo', 'ajetas.com'],
+      id: 'sanjivani-cse-highlight',
+      title: 'B.Tech CSE – Sanjivani University',
+      organization: 'Sanjivani University',
+      badge: 'Expected Graduation: 2027',
+      meta: ['CGPA: 7.00', 'Kopargaon, India'],
     },
   ],
-  avrmitraOrg: {
-    name: 'AVRMitra',
-    website: 'https://avrmitra.com/',
-    type: 'Technology Company',
-    ceo: 'Vaibhav More',
-    cfo: 'Vedant Ramdas Aher',
-    designation: 'Founder & CFO at AVRMitra',
-    responsibilities: [
-      'Financial Planning',
-      'Budgeting',
-      'Business Operations',
-      'Resource Allocation',
-      'Strategic Planning',
-    ],
-    launchedProduct: {
-      name: 'AJETAS',
-      website: 'https://www.ajetas.com/',
-      status: 'Successfully Launched and Live',
-      relationship: 'AJETAS is a product of AVRMitra',
-    },
-  },
 };
 
 export interface SocialProfileLink {
-  id: 'linkedin' | 'github' | 'instagram' | 'avrmitra-cfo' | 'email';
+  id: 'linkedin' | 'github' | 'instagram' | 'email';
   label: string;
   displayValue: string;
   url: string;
@@ -126,14 +99,6 @@ export const SOCIAL_PROFILES: SocialProfileLink[] = [
         },
       ]
     : []),
-  {
-    id: 'avrmitra-cfo',
-    label: 'AVRMitra CFO Profile',
-    displayValue: PROFILE.avrmitraCfoUrl,
-    url: PROFILE.avrmitraCfoUrl,
-    ariaLabel: 'AVRMitra CFO Profile of Vedant Ramdas Aher (opens in a new tab)',
-    isExternal: true,
-  },
   ...(PROFILE.email
     ? [
         {

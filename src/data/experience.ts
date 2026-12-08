@@ -21,7 +21,7 @@ export const EXPERIENCES: ExperienceItem[] = [
   {
     id: 'byteswap',
     organization: 'ByteSwap Solutions',
-    role: 'Internship Experience',
+    role: 'Software Engineering Intern',
     track: 'internship',
     statusBadge: '2-Month Internship',
     location: 'Pune, Maharashtra',
@@ -33,32 +33,6 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Organization: ByteSwap Solutions, Pune, Maharashtra',
       'Duration: 2-month industry internship',
     ],
-  },
-  {
-    id: 'avrmitra-cfo',
-    organization: 'AVRMitra',
-    role: 'Founder & CFO at AVRMitra',
-    track: 'leadership',
-    statusBadge: 'Founder & Executive Leadership',
-    location: 'AVRMitra · India',
-    durationOrPackage: 'Founder & CFO',
-    period: 'Active Leadership',
-    description:
-      'Founder & CFO at AVRMitra, serving in executive leadership behind the company and its successfully launched live product AJETAS (ajetas.com).',
-    highlights: [
-      'Company: AVRMitra',
-      'Role: Founder & Chief Financial Officer (CFO)',
-      'Profile: https://www.avrmitra.com/cfo',
-      'Launched Product: AJETAS (ajetas.com) — Successfully Launched and Live, a product of AVRMitra',
-      'Financial planning, budgeting, business operations, resource allocation, and strategic planning',
-    ],
-    profileUrl: 'https://www.avrmitra.com/cfo',
-    profileLabel: 'AVRMitra CFO Profile',
-    websiteUrl: 'https://avrmitra.com/',
-    websiteLabel: 'AVRMitra Website',
-    productUrl: 'https://www.ajetas.com/',
-    productLabel: 'Explore AJETAS',
-    productStatus: 'AJETAS · Successfully Launched & Live',
   },
 ];
 
@@ -86,26 +60,16 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
   {
     id: 'journey-projects',
     phase: 'Build',
-    title: 'AI & Full-Stack Product Builds',
+    title: 'AI & Full-Stack Software Projects',
     subtitle: 'Applied Engineering Portfolio',
-    dateLabel: 'Academic & Independent Systems',
+    dateLabel: 'Academic & Personal Systems',
     category: 'Projects',
     description:
-      'Architected and built practical software projects including HireMind AI, Educational RAG Learning Assistant, TripWise, AVR Green, RecoverAI, and Flower Business Website.',
-  },
-  {
-    id: 'journey-avrmitra',
-    phase: 'Lead',
-    title: 'Founder & CFO at AVRMitra',
-    subtitle: 'AVRMitra · AJETAS.com Live',
-    dateLabel: 'Company Leadership',
-    category: 'Leadership',
-    description:
-      'Serving as Founder & CFO at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com), overseeing financial planning, budgeting, resource allocation, and business operations.',
+      'Designed and built practical software projects including HireMind AI, Educational RAG Learning Assistant, TripWise, AVR Green, RecoverAI, and Kamlesh Ful Bhandar.',
   },
   {
     id: 'journey-shortfundly',
-    phase: 'Lead',
+    phase: 'Career',
     title: 'Incoming AI Engineer — Shortfundly',
     subtitle: 'Chennai, Tamil Nadu · ₹4.5 LPA',
     dateLabel: 'Offer Received · Pre-Joining',
@@ -121,6 +85,6 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
     dateLabel: '2027 (Expected)',
     category: 'Education',
     description:
-      'Targeted completion of B.Tech in Computer Science & Engineering, continuing into AI engineering and technology startup leadership.',
+      'Targeted completion of B.Tech in Computer Science & Engineering, continuing into software engineering and applied AI.',
   },
 ];

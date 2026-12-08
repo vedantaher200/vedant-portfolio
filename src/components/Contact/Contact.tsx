@@ -1,14 +1,13 @@
 import { useState } from 'react';
 import {
   AlertCircle,
-  Building2,
   CheckCircle2,
   ExternalLink,
   Loader2,
   Send,
 } from 'lucide-react';
 import { SocialBrandIcon } from '../Icons/BrandIcons';
-import { PROFILE, SOCIAL_PROFILES } from '../../data/profile';
+import { SOCIAL_PROFILES } from '../../data/profile';
 import {
   submitContactForm,
   validateContactPayload,
@@ -64,21 +63,6 @@ export function Contact() {
         />
       ),
     })),
-    {
-      id: 'avrmitra',
-      label: 'AVRMitra Website',
-      displayValue: PROFILE.avrmitraUrl,
-      url: PROFILE.avrmitraUrl,
-      ariaLabel: 'AVRMitra website (opens in a new tab)',
-      isExternal: true,
-      icon: (
-        <Building2
-          size={20}
-          style={{ color: 'var(--electric-blue)', flexShrink: 0 }}
-          aria-hidden="true"
-        />
-      ),
-    },
   ];
 
   return (
@@ -88,8 +72,7 @@ export function Contact() {
           <span className="section-eyebrow">Contact</span>
           <h2 className="section-title">Let&apos;s Connect &amp; Collaborate</h2>
           <p className="section-subtitle">
-            Reach out regarding AI Engineering, Full-Stack software builds, or AVRMitra startup
-            inquiries.
+            Reach out regarding software engineering, AI projects, or full-stack collaboration.
           </p>
         </div>
 
@@ -184,7 +167,7 @@ export function Contact() {
                   className="field-input"
                   value={formData.subject}
                   onChange={(e) => setFormData((prev) => ({ ...prev, subject: e.target.value }))}
-                  placeholder="Project collaboration, AI role, or AVRMitra inquiry"
+                  placeholder="Project collaboration, software engineering, or AI role inquiry"
                   required
                 />
               </div>

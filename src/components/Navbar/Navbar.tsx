@@ -67,7 +67,7 @@ export function Navbar({
             </span>
             <span>
               {PROFILE.shortName}
-              <span className="brand-text-sub">AI Engineer · Founder &amp; CFO</span>
+              <span className="brand-text-sub">B.Tech CSE · Software &amp; AI</span>
             </span>
           </a>
 

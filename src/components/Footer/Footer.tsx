@@ -10,7 +10,7 @@ export function Footer() {
         <div>
           <strong style={{ display: 'block', fontSize: '1rem' }}>{PROFILE.fullName}</strong>
           <span style={{ fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
-            Incoming AI Engineer (Shortfundly) · Founder &amp; CFO at AVRMitra · B.Tech CSE, Sanjivani University
+            B.Tech CSE Student · Incoming AI Engineer · Sanjivani University
           </span>
         </div>
 
@@ -18,10 +18,7 @@ export function Footer() {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
-          <a href="#leadership">AVRMitra</a>
-          <a href={PROFILE.avrmitraCfoUrl} target="_blank" rel="noopener noreferrer">
-            AVRMitra CFO Profile
-          </a>
+          <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
         </nav>
 

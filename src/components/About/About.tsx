@@ -1,4 +1,4 @@
-import { Briefcase, Cpu, ExternalLink, GraduationCap, Rocket } from 'lucide-react';
+import { Briefcase, Code2, Cpu, ExternalLink, GraduationCap } from 'lucide-react';
 import { PROFILE, SOCIAL_PROFILES } from '../../data/profile';
 import { SocialBrandIcon } from '../Icons/BrandIcons';
 
@@ -19,9 +19,9 @@ const ABOUT_PILLARS = [
     text: 'Artificial Intelligence, Generative AI, LLMs, Retrieval-Augmented Generation (RAG), NLP, and scalable Full-Stack engineering.',
   },
   {
-    icon: Rocket,
-    title: 'Entrepreneurship',
-    text: 'Founder & Chief Financial Officer (CFO) at AVRMitra, part of the company leadership behind the launch of AJETAS (ajetas.com), guiding financial planning, operations, and business strategy.',
+    icon: Code2,
+    title: 'Software Engineering',
+    text: 'Designing and building practical full-stack web, mobile, and database-driven software applications using Python, React, TypeScript, and Java.',
   },
 ];
 
@@ -49,11 +49,11 @@ export function About() {
         <div className="section-header">
           <span className="section-eyebrow">About Me</span>
           <h2 className="section-title">
-            Engineering Intelligent Systems &amp; Building Venture Foundations
+            Computer Science &amp; Engineering Undergraduate
           </h2>
           <p className="section-subtitle">
-            Combining Computer Science rigor, applied Generative AI, full-stack software delivery,
-            and startup financial leadership.
+            Combining B.Tech CSE fundamentals, applied Generative AI, and practical full-stack
+            software development.
           </p>
         </div>
 

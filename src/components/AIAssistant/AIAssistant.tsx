@@ -147,7 +147,7 @@ export function AIAssistant() {
               className="assistant-input"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about Vedant, AVRMitra, Shortfundly..."
+              placeholder="Ask about Vedant, B.Tech CSE, Shortfundly, or projects..."
               disabled={busy}
             />
             <button

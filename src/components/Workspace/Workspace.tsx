@@ -37,7 +37,7 @@ function evaluateCommand(rawInput: string): { output: string; isError?: boolean 
           '  about       Display Vedant Ramdas Aher profile summary',
           '  skills      List verified programming, AI & full-stack skills',
           '  projects    Show portfolio projects with development status',
-          '  experience  Show Shortfundly offer, ByteSwap internship & Founder & CFO at AVRMitra',
+          '  experience  Show Shortfundly offer & ByteSwap Solutions internship',
           '  education   Show B.Tech CSE details and CGPA breakdown',
           '  contact     Display verified profile and organization links',
           '  github      Show GitHub profile handle and repository link',
@@ -86,8 +86,6 @@ function evaluateCommand(rawInput: string): { output: string; isError?: boolean 
     case 'contact': {
       const lines = [
         `GitHub:   ${PROFILE.githubUrl}`,
-        `AVRMitra: ${PROFILE.avrmitraUrl} (${PROFILE.avrmitraOrg.designation} · CEO: ${PROFILE.avrmitraOrg.ceo})`,
-        `AJETAS:   ${PROFILE.avrmitraOrg.launchedProduct.website} (${PROFILE.avrmitraOrg.launchedProduct.relationship})`,
       ];
       if (PROFILE.linkedinUrl) lines.push(`LinkedIn: ${PROFILE.linkedinUrl}`);
       if (PROFILE.instagramUrl) lines.push(`Instagram: ${PROFILE.instagramUrl}`);
@@ -205,8 +203,8 @@ export function Workspace() {
               </span>
               <h3 style={{ fontSize: '1.25rem' }}>Vedant&apos;s Dev Desk</h3>
               <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
-                Built for rapid AI prototyping, RAG indexing, Spring Boot APIs, and startup
-                operations planning.
+                Built for rapid AI prototyping, RAG indexing, Spring Boot APIs, and full-stack
+                engineering workflows.
               </p>
             </div>
 

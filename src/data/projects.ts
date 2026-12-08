@@ -166,7 +166,7 @@ export const PROJECTS: ProjectItem[] = [
       'Mobile-first multi-tenant nursery management and commerce platform featuring centralized inventory, GST PDF invoicing, atomic stock reservation, and order tracking.',
     category: 'Business & Enterprise Systems',
     status: 'Completed',
-    projectContext: 'AVRMitra Multi-Tenant SaaS Platform',
+    projectContext: 'Multi-Tenant Nursery Management SaaS Platform',
     problemStatement:
       'Commercial nurseries struggle with fragmented spreadsheets, stock discrepancies, manual GST invoicing, and limited order visibility.',
     objective:

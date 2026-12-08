@@ -3,13 +3,11 @@ import { MotionConfig } from 'framer-motion';
 import { About } from './components/About/About';
 import { Career } from './components/Career/Career';
 import { CommandPalette } from './components/CommandPalette/CommandPalette';
-import { DualIdentity } from './components/DualIdentity/DualIdentity';
 import { Education } from './components/Education/Education';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { Experience } from './components/Experience/Experience';
 import { Footer } from './components/Footer/Footer';
 import { Hero } from './components/Hero/Hero';
-import { Leadership } from './components/Leadership/Leadership';
 import { Navbar } from './components/Navbar/Navbar';
 import { Skills } from './components/Skills/Skills';
 import { NAV_ITEMS } from './data/profile';
@@ -108,9 +106,7 @@ export function App() {
             onOpenCommandPalette={() => setCommandOpen(true)}
           />
           <About />
-          <DualIdentity />
           <Career />
-          <Leadership />
           <Education />
           <Experience />
           <Skills onSelectProjectByTitle={handleSelectProjectByTitle} />

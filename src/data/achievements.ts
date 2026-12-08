@@ -26,15 +26,4 @@ export const ACHIEVEMENTS: CredentialItem[] = [
     documentUrl: null,
     verified: true,
   },
-  {
-    id: 'ach-avrmitra-cfo',
-    title: 'Founder & CFO at AVRMitra',
-    issuer: 'AVRMitra · Technology Company',
-    category: 'Technical Competitions',
-    dateLabel: 'Company Leadership',
-    summary:
-      'Founder & CFO at AVRMitra (avrmitra.com), part of the company leadership behind its launched live product AJETAS (ajetas.com).',
-    documentUrl: null,
-    verified: true,
-  },
 ];

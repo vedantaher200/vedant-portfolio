@@ -1,18 +1,14 @@
-import { BadgeIndianRupee, Building2, CheckCircle2, ExternalLink, MapPin } from 'lucide-react';
-import { PROFILE } from '../../data/profile';
+import { BadgeIndianRupee, Briefcase, CheckCircle2, MapPin } from 'lucide-react';
 
 export function Career() {
-  const { avrmitraOrg } = PROFILE;
-
   return (
     <section id="career" className="section section-alt">
       <div className="container">
         <div className="section-header">
           <span className="section-eyebrow">Career Highlights</span>
-          <h2 className="section-title">AI Engineering Selection &amp; Startup Leadership</h2>
+          <h2 className="section-title">Industry Offer &amp; Internship Background</h2>
           <p className="section-subtitle">
-            Clear distinction between industry AI engineering selection and ongoing technology
-            startup leadership.
+            Verified career selection alongside hands-on software engineering internship experience.
           </p>
         </div>
 
@@ -54,62 +50,34 @@ export function Career() {
             </div>
           </article>
 
-          {/* Card 2: AVRMitra */}
+          {/* Card 2: ByteSwap Solutions */}
           <article className="glass-card glass-card-interactive career-card">
             <div className="career-card-head">
               <div>
-                <h3 className="career-org-title">Company: {avrmitraOrg.name}</h3>
-                <p className="career-role-sub">Role: Founder &amp; Chief Financial Officer (CFO)</p>
+                <h3 className="career-org-title">ByteSwap Solutions</h3>
+                <p className="career-role-sub">Software Engineering Intern</p>
               </div>
-              <span className="badge badge-emerald">{avrmitraOrg.type}</span>
+              <span className="badge badge-emerald">Completed · 2 Months</span>
             </div>
 
             <div className="career-meta-list">
               <span className="career-meta-item">
-                <Building2 size={16} aria-hidden="true" /> Executive Leadership
+                <Briefcase size={16} aria-hidden="true" /> 2-Month Industry Internship
               </span>
-              <a
-                href={PROFILE.avrmitraCfoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="career-meta-item"
-                aria-label="AVRMitra CFO Profile (opens in a new tab)"
-                style={{ color: 'var(--electric-blue)' }}
-              >
-                <ExternalLink size={15} aria-hidden="true" /> AVRMitra CFO Profile ({PROFILE.avrmitraCfoUrl})
-              </a>
-              <a
-                href={avrmitraOrg.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="career-meta-item"
-                style={{ color: 'var(--electric-blue)' }}
-              >
-                <ExternalLink size={15} aria-hidden="true" /> avrmitra.com
-              </a>
-              <a
-                href={avrmitraOrg.launchedProduct.website}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="career-meta-item"
-                style={{ color: 'var(--electric-blue)' }}
-              >
-                <ExternalLink size={15} aria-hidden="true" /> ajetas.com ({avrmitraOrg.launchedProduct.name} Live)
-              </a>
+              <span className="career-meta-item">
+                <MapPin size={16} aria-hidden="true" /> Pune, Maharashtra
+              </span>
             </div>
 
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-              Serving as {avrmitraOrg.designation}, part of the executive leadership behind{' '}
-              {avrmitraOrg.name} and its successfully launched live product{' '}
-              {avrmitraOrg.launchedProduct.name} alongside CEO {avrmitraOrg.ceo}.
+              Completed a 2-month software engineering internship at ByteSwap Solutions in Pune,
+              gaining practical industry experience in team-based development workflows.
             </p>
 
             <div className="pill-list">
-              {avrmitraOrg.responsibilities.map((item) => (
-                <span key={item} className="pill-chip">
-                  {item}
-                </span>
-              ))}
+              <span className="pill-chip">Industry Internship</span>
+              <span className="pill-chip">Software Engineering</span>
+              <span className="pill-chip">Pune, India</span>
             </div>
           </article>
         </div>

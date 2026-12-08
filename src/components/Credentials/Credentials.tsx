@@ -76,9 +76,9 @@ export function Credentials() {
             <span className="section-eyebrow">
               <Award size={13} aria-hidden="true" /> Verified Milestones
             </span>
-            <h2 className="section-title">Career &amp; Leadership Recognition</h2>
+            <h2 className="section-title">Career Selection &amp; Milestones</h2>
             <p className="section-subtitle">
-              Verified professional selections and startup executive milestones.
+              Verified professional career selection and academic milestones.
             </p>
           </div>
 

@@ -5,7 +5,7 @@ import type { JourneyPhase } from '../../types/portfolio';
 
 type PhaseFilter = 'All' | JourneyPhase;
 
-const PHASE_FILTERS: PhaseFilter[] = ['All', 'Learn', 'Build', 'Lead'];
+const PHASE_FILTERS: PhaseFilter[] = ['All', 'Learn', 'Build', 'Career'];
 
 function getPhaseBadgeClass(phase: JourneyPhase): string {
   switch (phase) {
@@ -13,7 +13,7 @@ function getPhaseBadgeClass(phase: JourneyPhase): string {
       return 'badge-blue';
     case 'Build':
       return 'badge-cyan';
-    case 'Lead':
+    case 'Career':
       return 'badge-emerald';
   }
 }
@@ -36,10 +36,10 @@ export function Journey() {
           <span className="section-eyebrow">
             <Compass size={13} aria-hidden="true" /> Build → Learn → Lead
           </span>
-          <h2 className="section-title">Academic, Engineering &amp; Leadership Journey</h2>
+          <h2 className="section-title">Academic &amp; Engineering Journey</h2>
           <p className="section-subtitle">
             Filter by phase or select any milestone connecting Sanjivani University, ByteSwap
-            Solutions, independent builds, Founder &amp; CFO leadership at AVRMitra, and Shortfundly selection.
+            Solutions, independent software builds, and Shortfundly selection.
           </p>
         </div>
 

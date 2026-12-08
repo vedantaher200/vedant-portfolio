@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Briefcase, Download, Eye, FileText, GraduationCap, Landmark, X } from 'lucide-react';
+import { Briefcase, Code2, Download, Eye, FileText, GraduationCap, X } from 'lucide-react';
 import { EDUCATION } from '../../data/education';
 import { PROFILE } from '../../data/profile';
 
@@ -45,10 +45,9 @@ export function Resume({
           <span className="section-eyebrow">
             <FileText size={13} aria-hidden="true" /> Curriculum Vitae
           </span>
-          <h2 className="section-title">Resume &amp; Executive Profile Summary</h2>
+          <h2 className="section-title">Resume &amp; Student Profile Summary</h2>
           <p className="section-subtitle">
-            Structured summary of education, AI engineering selection, internship background, and
-            AVRMitra executive leadership.
+            Structured summary of education, ByteSwap Solutions internship, full-stack &amp; AI projects, and Shortfundly selection.
           </p>
         </div>
 
@@ -65,8 +64,7 @@ export function Resume({
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
               {EDUCATION.degree} in {EDUCATION.field} at {EDUCATION.institution} (Expected{' '}
               {EDUCATION.expectedGraduation}), incoming AI Engineer at Shortfundly (₹4.5 LPA,
-              Chennai — Offer Received), ByteSwap Solutions 2-month intern (Pune), and Founder
-              &amp; CFO at AVRMitra.
+              Chennai — Offer Received), and ByteSwap Solutions 2-month Software Engineering intern (Pune).
             </p>
 
             <div className="resume-actions">
@@ -104,10 +102,10 @@ export function Resume({
               </div>
             </div>
             <div className="resume-snap-row">
-              <Landmark size={16} style={{ color: 'var(--emerald-accent)', flexShrink: 0 }} aria-hidden="true" />
+              <Code2 size={16} style={{ color: 'var(--emerald-accent)', flexShrink: 0 }} aria-hidden="true" />
               <div>
-                <strong>{PROFILE.avrmitraOrg.designation}</strong>
-                <span>ajetas.com (Launched Product) · avrmitra.com</span>
+                <strong>ByteSwap Solutions — Software Engineering Intern</strong>
+                <span>2-Month Internship · Pune · Certificate Verified</span>
               </div>
             </div>
           </div>
@@ -174,7 +172,7 @@ export function Resume({
                     {PROFILE.fullName} — {PROFILE.headline}
                   </p>
                   <p className="mono" style={{ fontSize: '0.84rem', marginTop: '0.35rem' }}>
-                    GitHub: {PROFILE.githubUrl} · Organization: {PROFILE.avrmitraUrl}
+                    GitHub: {PROFILE.githubUrl} · Email: {PROFILE.email}
                   </p>
                 </div>
                 <div className="case-study-box">
@@ -186,11 +184,10 @@ export function Resume({
                   </p>
                 </div>
                 <div className="case-study-box">
-                  <h4>Experience &amp; Leadership</h4>
+                  <h4>Experience &amp; Career Milestones</h4>
                   <ul className="bullet-list">
                     <li>Shortfundly — AI Engineer (Selected / Offer Received · ₹4.5 LPA · Chennai)</li>
-                    <li>ByteSwap Solutions — 2-Month Internship (Pune, Maharashtra)</li>
-                    <li>AVRMitra — Founder &amp; CFO at AVRMitra (Product: AJETAS · ajetas.com · avrmitra.com)</li>
+                    <li>ByteSwap Solutions — Software Engineering Intern, 2-Month Internship (Pune, Maharashtra)</li>
                   </ul>
                 </div>
               </div>

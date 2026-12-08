@@ -12,8 +12,8 @@ export interface AssistantReply {
 
 export const SUGGESTED_QUESTIONS: string[] = [
   'Who is Vedant Aher?',
+  'What is his B.Tech CSE education?',
   'What are his AI projects?',
-  'What is his role at AVRMitra?',
   'What is his Shortfundly career status?',
   'What technologies does he use?',
 ];
@@ -37,19 +37,18 @@ function buildLocalReply(rawQuery: string): AssistantReply {
   }
 
   if (
-    q.includes('avrmitra') ||
-    q.includes('ajetas') ||
-    q.includes('cfo') ||
-    q.includes('ceo') ||
-    q.includes('startup') ||
-    q.includes('vaibhav') ||
-    q.includes('leadership')
+    q.includes('education') ||
+    q.includes('sanjivani') ||
+    q.includes('university') ||
+    q.includes('college') ||
+    q.includes('degree') ||
+    q.includes('cse') ||
+    q.includes('cgpa')
   ) {
-    const org = PROFILE.avrmitraOrg;
     return {
-      answer: `At ${org.name} (${org.website}), ${org.cfo} serves as ${org.designation} alongside CEO ${org.ceo}. ${org.launchedProduct.name} (${org.launchedProduct.website}) is a successfully launched live product of ${org.name}. Focus areas include ${org.responsibilities.join(', ')}.`,
+      answer: `${PROFILE.fullName} is pursuing a B.Tech in Computer Science & Engineering (CSE) at Sanjivani University, Kopargaon (Expected 2027, CGPA: 7.00).`,
       sourceMode: 'local-verified',
-      relatedSection: '#leadership',
+      relatedSection: '#education',
     };
   }
 
@@ -121,7 +120,7 @@ function buildLocalReply(rawQuery: string): AssistantReply {
 
   if (q.includes('github') || q.includes('repo') || q.includes('contact') || q.includes('resume')) {
     return {
-      answer: `You can connect with Vedant via LinkedIn (${PROFILE.linkedinUrl}), GitHub (${PROFILE.githubUrl}), Instagram (${PROFILE.instagramUrl}), his AVRMitra CFO profile (${PROFILE.avrmitraCfoUrl}), or email at ${PROFILE.email}.`,
+      answer: `You can connect with Vedant via LinkedIn (${PROFILE.linkedinUrl}), GitHub (${PROFILE.githubUrl}), Instagram (${PROFILE.instagramUrl}), or email at ${PROFILE.email}.`,
       sourceMode: 'local-verified',
       relatedSection: '#contact',
     };
@@ -129,7 +128,7 @@ function buildLocalReply(rawQuery: string): AssistantReply {
 
   if (q.includes('who') || q.includes('vedant') || q.includes('about') || q.includes('hello') || q.includes('hi')) {
     return {
-      answer: `${PROFILE.fullName}, professionally known as ${PROFILE.shortName}, is a B.Tech Computer Science & Engineering student at Sanjivani University (Expected 2027), incoming AI Engineer at Shortfundly, Chennai (Offer Received), and Founder & CFO at AVRMitra.`,
+      answer: `${PROFILE.fullName}, professionally known as ${PROFILE.shortName}, is a B.Tech Computer Science & Engineering (CSE) student at Sanjivani University, Kopargaon (Expected 2027), and an incoming AI Engineer at Shortfundly, Chennai (Offer Received).`,
       sourceMode: 'local-verified',
       relatedSection: '#about',
     };
@@ -137,7 +136,7 @@ function buildLocalReply(rawQuery: string): AssistantReply {
 
   const experienceSummary = EXPERIENCES.map((e) => `${e.organization} (${e.statusBadge})`).join(', ');
   return {
-    answer: `I answer strictly from Vedant Ramdas Aher's verified portfolio records without fabricating facts. Try asking about his Shortfundly offer, AVRMitra CFO role, Sanjivani University education, AI & Full-Stack projects, or technical stack. Recorded career tracks: ${experienceSummary}.`,
+    answer: `I answer strictly from Vedant Ramdas Aher's verified portfolio records without fabricating facts. Try asking about his B.Tech CSE degree at Sanjivani University, Shortfundly offer, ByteSwap internship, AI & Full-Stack projects, or technical stack. Recorded career tracks: ${experienceSummary}.`,
     sourceMode: 'local-verified',
   };
 }

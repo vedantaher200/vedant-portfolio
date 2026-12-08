@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { Landmark, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import type { SocialProfileLink } from '../../data/profile';
 
 interface BrandIconProps {
@@ -76,7 +76,6 @@ export function SocialBrandIcon({
 }: BrandIconProps & { platform: SocialProfileLink['id'] }) {
   if (platform === 'linkedin') return <LinkedInIcon size={size} style={style} />;
   if (platform === 'instagram') return <InstagramIcon size={size} style={style} />;
-  if (platform === 'avrmitra-cfo') return <Landmark size={size} style={style} aria-hidden="true" />;
   if (platform === 'email') return <Mail size={size} style={style} aria-hidden="true" />;
   return <GitHubIcon size={size} style={style} />;
 }
